@@ -29,11 +29,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796219758,
-        "narHash": "sha256-kyQl69jf8BanPuAC+PaUbiQG+J26RD8y5roJmcS8aRo=",
+        "lastModified": 1796344489,
+        "narHash": "sha256-dtZnU4xsFmQgFOrZW2xvQk/eSkDueUBI9FkkEG/3cMs=",
         "ref": "refs/heads/main",
-        "rev": "d5cf0291352620817c01759a3cd23d86c467f23b",
-        "revCount": 8411,
+        "rev": "2f356eaa912bf3c3304463725174492cadfacf45",
+        "revCount": 8418,
         "type": "git",
         "url": "https://forgejo.ellis.link/continuwuation/continuwuity"
       },
